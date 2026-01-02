@@ -1,0 +1,38 @@
+# Flight Automation Project
+
+This project implements Selenium WebDriver automation for three different web applications as per the assignment requirements.
+
+## Features Implemented
+
+### 1. Search Functionality (Google)
+- Automates Google search with search term
+- Uses both CSS Selectors and XPath locators
+- Verifies search results are displayed
+- Counts and reports search results
+
+### 2. Login and Logout Functionality (SauceDemo)
+- Tests valid login/logout flow
+- Tests invalid login with error verification
+- Uses ID, CSS, and XPath locators
+- Verifies successful login and logout
+
+### 3. Flight Booking (PHPTravels)
+- Complete flight booking flow
+- Implements title checkpoint (Mr./Mrs./Miss selection)
+- Uses dynamic XPath and CSS selectors
+- Fills passenger details and confirms booking
+
+## Project Structure
+- `pages/` - Page Object Model classes
+- `tests/` - Test cases
+- `locators/` - Locator definitions
+- `utils/` - Utility functions
+- `config.py` - Configuration settings
+- `run_tests.py` - Main test runner
+
+## Setup Instructions
+
+1. **Install Python 3.8+**
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
